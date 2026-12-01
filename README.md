@@ -44,6 +44,7 @@ If a step fails, fix the requirement and run `./install.sh` again. Running it tw
 | [`issues-resolvers`](skills/issues-resolvers/SKILL.md) | Triages open GitHub issues, plans the ones worth fixing, then opens a PR per approved plan |
 | [`issues-finders-and-resolvers`](skills/issues-finders-and-resolvers/SKILL.md) | Audits a product, files the top problems as issues, and merges a fix for each |
 | [`ux-ui-best-practice`](skills/ux-ui-best-practice/SKILL.md) | Restructures a flat page with UX laws, then adds purposeful motion |
+| [`humanize`](skills/humanize/SKILL.md) | `/humanize` rewrites text so it reads like a person wrote it: strips AI tells, keeps every fact and the writer's voice |
 
 ## Plugins
 
