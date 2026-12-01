@@ -83,6 +83,8 @@ Work through the approved PRs one at a time. For each:
 
 Do not merge, release or close issues by hand unless the user or the project's instructions say to. If they do (for example a memory saying "merge and release after testing"), follow that.
 
+**UI changes need the user's specific approval.** Anything a user sees counts: layout, styling, spacing, images, videos, GIFs, page copy, a site page or an app's webview. Before merging such a PR, show before and after screenshots and wait for the user to approve that PR by name. This holds even when the loop, a memory or the project says to merge without asking, and it holds for removing visual content (a video, an image, a section). Approving a plan is not approving its UI result.
+
 Never add AI attribution to commits or PRs (no `Co-Authored-By`, no "Generated with" lines).
 
 If the plan turns out wrong mid-fix (different cause, much bigger change), stop that PR and tell the user with the new facts instead of shipping a different fix than the one they approved.

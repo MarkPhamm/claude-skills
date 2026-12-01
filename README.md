@@ -29,7 +29,7 @@ If a step fails, fix the requirement and run `./install.sh` again. Running it tw
 |---|---|---|
 | `skills/` | My own skills | `~/.claude/skills/` |
 | `CLAUDE.md` | Global instructions (no AI attribution in commits or PRs) | `~/.claude/CLAUDE.md` (existing file backed up as `CLAUDE.md.bak`) |
-| `settings.json` | Model, theme, no commit attribution, and which skills are turned off | merged into `~/.claude/settings.json` (other keys, including `autoMode`, left as they are) |
+| `settings.json` | Model, effort per model, advisor model, compaction window, theme, no commit attribution, and which skills are turned off | merged into `~/.claude/settings.json` (other keys, including `autoMode`, left as they are) |
 | `memory/` | Generic memories: how I like Claude to write, review and commit | every `~/.claude/projects/*/memory/` (added, existing memories kept) |
 | `install.sh` | Installs everything below | — |
 
@@ -81,6 +81,16 @@ Installed with [`npx skills`](https://skills.sh) or their own CLI, not as plugin
 | dbt Labs | [dbt-labs/dbt-agent-skills](https://github.com/dbt-labs/dbt-agent-skills) | dbt: building models, unit tests, Semantic Layer, dbt Cloud job troubleshooting, Mesh impact checks, warehouse moves, Fusion migration |
 | Hallmark | [nutlope/hallmark](https://github.com/nutlope/hallmark) | Design skill for new pages that should not look generated |
 | Agent Reach | [Panniantong/Agent-Reach](https://github.com/Panniantong/Agent-Reach) | Read-only fetch of posts, comments, captions and listings when built-in web tools cannot |
+
+## Claude Code on the web
+
+Cloud sessions don't read this machine's `~/.claude`. To get the same setup in each one, paste this into the **Setup script** of your environment (claude.ai/code → environment selector → Edit environment). It runs as root before Claude starts:
+
+```
+git clone --depth 1 https://github.com/MarkPhamm/claude-skills /tmp/claude-skills && /tmp/claude-skills/install.sh
+```
+
+`CLAUDE.md`, settings and memories land in `/root/.claude`. claude.ai account and org skills sync on their own. The docs say a cloud session doesn't read `~/.claude/skills`, so for a skill to show up there for sure, also upload it as a claude.ai skill (claude.ai → Customize → Skills).
 
 ## Not in this repo
 

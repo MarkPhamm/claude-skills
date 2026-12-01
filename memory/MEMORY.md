@@ -18,3 +18,4 @@
 - [no-icons](writing/no-icons.md) — Never use icons/emoji (checkmarks, crosses, warning signs, colored dots, rockets etc.) anywhere: files, notes, docs, MRs, commits, chat replies, skills
 - [ui-consistency](writing/ui-consistency.md) — Sibling UI (cards, buttons, tables, screenshots) must match: same shape, one-line labels, aligned actions
 - [resume-count-full-scope](writing/resume-count-full-scope.md) — For resume bullets, count the whole project scope (all models incl. teammates' and pending/unmerged MRs), not just merged or own work
+- [UI changes need approval](git/ui-changes-need-approval.md) — never merge a user-visible change without the user's OK on that PR

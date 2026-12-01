@@ -17,6 +17,8 @@ Five stages, run in order:
 
 The user asked for the whole loop, so there is no approval gate between stages. That makes your own verification the only quality gate, and every stage below is built around it. If the user asks to review the issues or plans first, stop at that point and wait.
 
+**UI changes need the user's specific approval.** Anything a user sees counts: layout, styling, spacing, images, videos, GIFs, page copy, a site page or an app's webview. This is the loop's one approval gate: before merging a PR with a UI change, show before and after screenshots and wait for the user to approve that PR by name. This holds even when the loop, a memory or the project says to merge without asking, and it holds for removing visual content (a video, an image, a section).
+
 ## 1. Orient
 
 From the repo root:
@@ -124,6 +126,7 @@ Work most critical first, one PR at a time. Branch each one from the freshly upd
 6. Run `gh pr create`. The body says `Fixes #N`, the cause, the fix, and the decisive verification output.
 7. Run `gh pr checks <pr> --watch`. If a check fails, read the logs, fix it and push again. Re-run a flaky failure, such as a timeout or a runner dying, once.
 8. When CI is green and verification passed, merge with the repo's usual method, for example `gh pr merge <pr> --merge`. Never bypass branch protection or required reviews: no `--admin`. If a review is required, leave the PR open and say so.
+9. A PR that changes the UI is not merged in step 8: post its before and after screenshots, leave it open, and merge only after the user approves it by name.
 
 Stop and tell the user, rather than shipping something different, if a fix turns out to have a different cause or to be much bigger than planned. Approval to fix the planned problem is not approval to rewrite something else.
 

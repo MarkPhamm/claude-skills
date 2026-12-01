@@ -119,14 +119,19 @@
       "effortLevel": "high"
     },
     "claude-opus-5-5": {
-      "effortLevel": "medium"
+      "effortLevel": "high"
     },
     "claude-fable-5": {
       "effortLevel": "high"
     },
     "claude-fable-5-2": {
       "effortLevel": "high"
+    },
+    "claude-sonnet-5-5": {
+      "effortLevel": "high"
     }
   },
-  "theme": "dark"
+  "theme": "dark",
+  "advisorModel": "opus",
+  "autoCompactWindow": 400000
 }
